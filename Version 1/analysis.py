@@ -20,7 +20,7 @@ def albums_rated(data: list[dict[str, str]], target: int):
     for row in data:
         album_name = row["Album"]
         try:
-            rating = float(row["ratings"])
+            rating = float(row["Rating"])
         except (ValueError, KeyError):
             continue
 
@@ -28,7 +28,6 @@ def albums_rated(data: list[dict[str, str]], target: int):
             rated_albums.append(album_name)
 
     return rated_albums
-
 
 def main():
     csv_data = data_loader(Path("aoty.csv"))
