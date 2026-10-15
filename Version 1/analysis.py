@@ -18,7 +18,7 @@ def albums_rated(data: list[dict[str, str]], target: int):
         return "Target invalid; must be between 0 and 10"
 
     for row in data:
-        album_name = row["albums"]
+        album_name = row["Album"]
         try:
             rating = float(row["ratings"])
         except (ValueError, KeyError):
