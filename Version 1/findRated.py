@@ -1,10 +1,4 @@
-from typing import Union
-
-def albums_rated(data: list[dict[str, str]], target: int) -> Union[list[str], str]:
-    """
-    parameters:
-    returns: string
-    """
+def albums_rated(data: list[dict[str, str]], target: int) -> list | str:
     if not (0 <= target <= 100):
         return "Target invalid; must be between 0 and 100"
 

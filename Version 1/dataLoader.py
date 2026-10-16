@@ -2,10 +2,6 @@ import csv
 from pathlib import Path
 
 def data_loader(filepath: Path) -> list[dict[str, str]]:
-    """
-    parameters: filepath
-    returns: list of dicts
-    """
     album_data = []
     try:
         with filepath.open(encoding="utf-8") as f:
