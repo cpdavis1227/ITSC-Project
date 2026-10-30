@@ -1,5 +1,6 @@
 import dataLoader
 import findRated
+import func3
 
 def main():
     csv_path = dataLoader.Path("aoty.csv")
