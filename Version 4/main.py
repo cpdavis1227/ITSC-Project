@@ -19,8 +19,8 @@ def main():
     csv_data = dataLoader.data_loader(csv_path)
 
     # sets target artist & album
-    target_artist = "Porter Robinson"
-    target_rating = 100
+    target_artist = "Invent Animate"
+    target_rating = 80
 
     # stores the average rating from artistAveragy.py
     avg_rating = artistAverage.artist_average(csv_data, artist=target_artist)
@@ -30,7 +30,6 @@ def main():
 
     # lists all releases and their rating for an artist
     artist_release_list = artistRatings.artist_ratings(csv_data, artist=target_artist)
-
 
     # prints the results
     print(f"Albums matching target rating: {find_rated_results}\n")

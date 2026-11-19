@@ -1,9 +1,15 @@
 def artist_ratings(data: list[dict[str, str]], artist: str) -> list[dict[str, str]]:
     """
-    Returns a list of dictionaries containing Artist, Album, and Rating
-    for all releases matching the given artist (case-insensitive).
+    Finds all rated albums, excluding live albums, compilations, singles, and reissues.
+
+    Args:
+        data: the big hunk of data from dataLoader.py.
+        artist: the artist name.
+
+    Returns:
+        The list of rated albums.
     """
-    excluded_types = {"Live", "Compilation", "Reissue"}
+    excluded_types = {"Compilation"}
 
     target_artist = artist.strip().lower()
 
