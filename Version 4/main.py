@@ -1,7 +1,7 @@
-from pathlib import Path
 import dataLoader
 import findRated
 import artistAverage
+import artistRatings
 
 def main():
     """
@@ -9,13 +9,13 @@ def main():
     as well as finding all albums that match a target rating.
 
     Args:
-        None
+        dont have any, its main
 
     Returns:
         None
     """
     # loads data from aoty.csv
-    csv_path = Path("aoty.csv")
+    csv_path = "aoty.csv"
     csv_data = dataLoader.data_loader(csv_path)
 
     # sets target artist & album
@@ -28,9 +28,20 @@ def main():
     # stores all albums rated target_rating from findRated.py
     find_rated_results = findRated.albums_rated(csv_data, target=target_rating)
 
+    # lists all releases and their rating for an artist
+    artist_release_list = artistRatings.artist_ratings(csv_data, artist=target_artist)
+
+
     # prints the results
-    print(f"Albums matching target rating: {find_rated_results}")
-    print(f"The average rating for {target_artist} is {avg_rating:.2f}")
+    print(f"Albums matching target rating: {find_rated_results}\n")
+    print(f"The average rating for {target_artist} is {avg_rating}\n")
+
+    if not artist_release_list:
+        print("No albums found for that artist.")
+    else:
+        for item in artist_release_list:
+            print(f"{item['Artist']} - {item['Album']}: {item['Rating']}")
+
 
 
 if __name__ == "__main__":

@@ -1,29 +1,29 @@
-import csv
-from pathlib import Path
 
-def data_loader(filepath: Path) -> list[dict[str, str]]:
+import pandas as pd
+
+# refactored to use pandas rather than built in modules n such
+def data_loader(filepath: str) -> list[dict[str, str]]:
     """
-    A function that loads and stores data from aoty.csv to be used in other functions.
+    Loads and stores data from a CSV file to be used in other functions.
 
     Args:
         filepath: Path to the file to be loaded.
 
     Returns:
-        album_data: A list of dictionaries from each row of the csv.
+        album_data: A list of dictionaries from each row of the CSV.
     """
-    album_data = []
     try:
-        with filepath.open(encoding="utf-8-sig") as f:
-            csv_reader = csv.DictReader(f, delimiter=",")
-            if csv_reader.fieldnames:
-                csv_reader.fieldnames = [field.strip() for field in csv_reader.fieldnames]
+        df = pd.read_csv(
+            filepath,
+            encoding="utf-8-sig", # csv is in utf 8 sig, code breaks without this
+            dtype=str,
+            keep_default_na=False,
+        )
+        df.columns = df.columns.str.strip()
+        df = df.apply(lambda col: col.str.strip())
 
-            for row in csv_reader:
-                cleaned_row = {k: (v.strip() if v else "") for k, v in row.items()}
-                album_data.append(cleaned_row)
+        return df.to_dict(orient="records")
 
     except FileNotFoundError:
         print(f"Error: The file '{filepath}' does not exist.")
-
-    return album_data
-
+        return []

@@ -24,4 +24,4 @@ def artist_average(data: list[dict[str, str]], artist: str) -> float:
             except ValueError:
                 continue
 
-    return total_rating / album_count if album_count > 0 else 0.0
+    return int(total_rating / album_count if album_count > 0 else 0.0) / 10
