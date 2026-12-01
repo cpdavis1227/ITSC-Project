@@ -34,7 +34,7 @@ def build_artist_index(
     data: list[dict[str, str]],
 ) -> dict[str, list[dict[str, str]]]:
     """
-    Refactors flat row data into a hash map keyed by normalized artist name
+    refactors flat row data into a hash map keyed by normalized artist name
     for O(1) average-case artist lookups.
     """
     index: dict[str, list[dict[str, str]]] = {}
