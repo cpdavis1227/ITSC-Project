@@ -1,8 +1,7 @@
 EXCLUDED_TYPES = {"Live", "Single", "Compilation", "Reissue"}
 
-
 def _is_valid_rating(rating_str: str) -> bool:
-    """checks whether a rating string can be converted to a float."""
+    # checks whether a rating string can be converted to a float.
     try:
         float(rating_str)
         return True
@@ -14,8 +13,15 @@ def artist_ratings(
     artist_index: dict[str, list[dict[str, str]]], artist: str
 ) -> list[dict[str, str]]:
     """
-    Finds all rated studio albums for an artist, excluding live albums,
+    finds all rated studio albums for an artist, excluding live albums,
     compilations, singles, and reissues.
+
+    args:
+        artist_index: (dict[str, list[dict[str, str]]])
+        artist: str, artist to take average of
+
+    returns:
+        list[dict[str, str]]
     """
     target_artist = artist.strip().lower()
     rows = artist_index.get(target_artist, [])

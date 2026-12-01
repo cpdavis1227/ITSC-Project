@@ -1,10 +1,8 @@
 EXCLUDED_TYPES = {"Live", "Single", "Compilation", "Reissue"}
 
-
 def binary_search_bounds(
     arr: list[tuple[float, str]], target: float, find_first: bool
 ) -> int:
-    """Finds the lower or upper index boundary for a target rating."""
     low, high = 0, len(arr)
 
     while low < high:
@@ -15,7 +13,6 @@ def binary_search_bounds(
             low = mid + 1
 
     return low
-
 
 def albums_rated(data: list[dict[str, str]], target: int) -> list[str]:
     """
@@ -31,7 +28,7 @@ def albums_rated(data: list[dict[str, str]], target: int) -> list[str]:
     if not (0 <= target <= 100):
         raise ValueError("Target invalid; must be between 0 and 100")
 
-    valid_releases: list[tuple[float, str]] = []
+    valid_releases = []
     for row in data:
         if row.get("Type", "").strip() in EXCLUDED_TYPES or "Album" not in row:
             continue
@@ -45,6 +42,7 @@ def albums_rated(data: list[dict[str, str]], target: int) -> list[str]:
 
     valid_releases.sort()
 
+    # uses binary searches to find first and last occurrences of albums in target rating
     target_float = float(target)
     start_idx = binary_search_bounds(valid_releases, target_float, find_first=True)
     end_idx = binary_search_bounds(valid_releases, target_float, find_first=False)

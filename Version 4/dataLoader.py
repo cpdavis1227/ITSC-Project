@@ -1,6 +1,5 @@
 import pandas as pd
 
-
 def data_loader(filepath: str) -> list[dict[str, str]]:
     """
     Loads and cleans data from a CSV file using pandas.
@@ -34,10 +33,16 @@ def build_artist_index(
     data: list[dict[str, str]],
 ) -> dict[str, list[dict[str, str]]]:
     """
-    refactors flat row data into a hash map keyed by normalized artist name
+    refactors flat row data into a hash map keyed by artist name
     for O(1) average-case artist lookups.
+
+    args:
+        data: the whole chunk of data just loaded
+
+    returns:
+        index: keyed hash map
     """
-    index: dict[str, list[dict[str, str]]] = {}
+    index = {}
     for row in data:
         artist_key = row.get("Artist", "").strip().lower()
         if artist_key:
