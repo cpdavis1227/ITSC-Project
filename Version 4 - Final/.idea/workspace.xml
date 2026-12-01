@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="57d01738-a866-4bbd-8663-0634bd842c8f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Version 4.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aoty.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/artistAverage.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/artistRatings.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dataLoader.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/findRated.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/testFile.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;cpdavis1227&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/cpdavis1227/ITSC-Project.git&quot;,
+    &quot;accountId&quot;: &quot;a80ef1cf-5312-4bda-89d6-478ddeb4d25c&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.9401511026641014" />
+      <entry key="MS500" value="4.398417570348337" />
+      <entry key="S2" value="7.9920195300626675" />
+      <entry key="S5" value="14.17581950060457" />
+      <entry key="S10" value="22.597211100565143" />
+      <entry key="S30" value="48.28787314113717" />
+      <entry key="S60" value="76.91480928189979" />
+      <entry key="M2" value="112.2925710656699" />
+      <entry key="M5" value="169.4902042208817" />
+      <entry key="M10" value="234.75118059653653" />
+      <entry key="M15" value="288.2705730451107" />
+      <entry key="M30" value="393.6738125730624" />
+      <entry key="H1" value="486.5141622872135" />
+      <entry key="H2" value="549.9213720037193" />
+      <entry key="H4" value="587.2468332261697" />
+      <entry key="D1" value="621.7090767791314" />
+      <entry key="W1" value="627.949964713435" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.4634885068575865E-36" />
+      <entry key="MS500" value="6.808914225390819E-8" />
+      <entry key="S2" value="0.016153605253874437" />
+      <entry key="S5" value="0.19200289912151713" />
+      <entry key="S10" value="0.438181354146336" />
+      <entry key="S30" value="0.7595411323680091" />
+      <entry key="S60" value="0.871516570334949" />
+      <entry key="M2" value="0.9335512476338867" />
+      <entry key="M5" value="0.9797621770196647" />
+      <entry key="M10" value="1.1448548810850463" />
+      <entry key="M15" value="1.4500694862611645" />
+      <entry key="M30" value="2.3415581411570994" />
+      <entry key="H1" value="3.314005840353823" />
+      <entry key="H2" value="4.041326752679129" />
+      <entry key="H4" value="4.487556295456592" />
+      <entry key="D1" value="4.909588435181504" />
+      <entry key="W1" value="4.98695583259406" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.8975370558695854" />
+      <entry key="MS500" value="4.380679867140709" />
+      <entry key="S2" value="7.992976029218213" />
+      <entry key="S5" value="14.319420740370337" />
+      <entry key="S10" value="22.97793688347568" />
+      <entry key="S30" value="49.01108979490683" />
+      <entry key="S60" value="77.76364581550001" />
+      <entry key="M2" value="113.21082094996304" />
+      <entry key="M5" value="170.45755237866985" />
+      <entry key="M10" value="235.88402293676992" />
+      <entry key="M15" value="289.7084610694184" />
+      <entry key="M30" value="396.0043252597043" />
+      <entry key="H1" value="489.820175559156" />
+      <entry key="H2" value="553.957807577666" />
+      <entry key="H4" value="591.7316728743294" />
+      <entry key="D1" value="626.6181700024853" />
+      <entry key="W1" value="632.9368486937489" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MLHKQSb2ZqGdGyEnzEzWc9Na3o" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.artistAverage.executor": "Run",
+    "Python.artistRatings.executor": "Run",
+    "Python.dataLoader.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.testFile.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/cdavis/Documents/Project Version History/ITSC Project/Version 4 - Final",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-9e1d95ea72ba-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.329" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="57d01738-a866-4bbd-8663-0634bd842c8f" name="Changes" comment="" />
+      <created>1795122863176</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795122863176</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
