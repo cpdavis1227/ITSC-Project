@@ -1,27 +1,40 @@
-def artist_average(data: list[dict[str, str]], artist: str) -> float:
+def artist_average(
+    artist_index: dict[str, list[dict[str, str]]], artist: str
+) -> float:
     """
-    A function that returns the average rating for a given artist.
-
-    Args:
-        data: the list of data to calculate the average rating for, from aoty.csv.
-        artist: the artist to calculate the average rating for, from aoty.csv.
-
-    Returns:
-        the average rating for a given artist across all of their discography.
+    Calculates the average rating for a given artist across their discography,
+    truncated to one decimal place on a 10-point scale.
     """
+    target_artist = artist.strip().lower()
+    rows = artist_index.get(target_artist, [])
+
     total_rating = 0.0
     album_count = 0
 
-    target_artist = artist.strip().lower()
+    for row in rows:
+        try:
+            total_rating += float(row.get("Rating", ""))
+            album_count += 1
+        except ValueError:
+            continue
 
-    for row in data:
-        row_artist = row.get("Artist")
+    if album_count == 0:
+        return 0.0
 
-        if row_artist and row_artist.strip().lower() == target_artist:
-            try:
-                total_rating += float(row.get("Rating", 0))
-                album_count += 1
-            except ValueError:
-                continue
+    return int(total_rating / album_count) / 10
 
-    return int(total_rating / album_count if album_count > 0 else 0.0) / 10
+
+def classify_artist(avg_rating: float, eligible_album_count: int) -> str:
+    """
+    Rule-based decision logic that assigns a reception tier based on
+    average score (0.0 - 10.0 scale) and eligible studio album count.
+    """
+    if eligible_album_count == 0:
+        return "Unrated / Insufficient Data"
+    if avg_rating >= 8.5 and eligible_album_count >= 3:
+        return "Phenomenal Discography"
+    if avg_rating >= 7.5:
+        return "Great Ratings"
+    if avg_rating >= 6.0:
+        return "Good Ratings"
+    return "Bad Ratings"

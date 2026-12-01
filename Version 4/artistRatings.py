@@ -1,24 +1,32 @@
-def artist_ratings(data: list[dict[str, str]], artist: str) -> list[dict[str, str]]:
+EXCLUDED_TYPES = {"Live", "Single", "Compilation", "Reissue"}
+
+
+def _is_valid_rating(rating_str: str) -> bool:
+    """checks whether a rating string can be converted to a float."""
+    try:
+        float(rating_str)
+        return True
+    except ValueError:
+        return False
+
+
+def artist_ratings(
+    artist_index: dict[str, list[dict[str, str]]], artist: str
+) -> list[dict[str, str]]:
     """
-    Returns a list of dictionaries containing Artist, Album, and Rating
-    for all releases matching the given artist (case-insensitive).
-
-    args:
-
-    returns:
-        the list of dictionaries containing Artist, Album, and Rating
+    Finds all rated studio albums for an artist, excluding live albums,
+    compilations, singles, and reissues.
     """
-    excluded_types = {"Live", "Compilation", "Reissue"}
-
     target_artist = artist.strip().lower()
+    rows = artist_index.get(target_artist, [])
 
     return [
         {
             "Artist": row.get("Artist", ""),
             "Album": row.get("Album", ""),
-            "Rating": row.get("Rating", "") ,
+            "Rating": row.get("Rating", ""),
         }
-        for row in data
-        if row.get("Artist", "").strip().lower() == target_artist
-        and row.get("Type") not in excluded_types
+        for row in rows
+        if row.get("Type", "").strip() not in EXCLUDED_TYPES
+        and _is_valid_rating(row.get("Rating", "").strip())
     ]
