@@ -13,7 +13,7 @@ In earlier versions, `artist_average` and `artist_ratings` used the raw list ret
 Key edge cases handled include:
 * **Malformed or Missing Data:** Non-numeric ratings are caught via `try...except ValueError` blocks so they don't cause crashes or skewed results.
 * **Input Normalization:** Artist names and CSV columns are stripped of whitespace and normalized to lowercase during indexing and querying to prevent false negatives.
-* **Boundary Validation:** albums_rated validates that the target rating is within 0–100, and data_loader handles missing files without crashing.
+* **Boundary Validation:** `albums_rated` validates that the target rating is within 0–100, and `data_loader` handles missing files without crashing.
 
 ---
 

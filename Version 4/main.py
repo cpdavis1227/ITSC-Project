@@ -3,7 +3,6 @@ import findRated
 import artistAverage
 import artistRatings
 
-
 def generate_summary_report(
         csv_data: list[dict[str, str]],
         artist_index: dict[str, list[dict[str, str]]],
