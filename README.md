@@ -1,6 +1,6 @@
 # Program README + Design Justification Memo
 
-# Introduction
+## Introduction
 
 This program is a semester-long project in my Intro to Computer Science II class. This program uses a CSV file of all of my album rating data from `albumoftheyear.com`, and demonstrates CSV file input, sorting algoritms, binary and linear searches, use of the `pandas` library, and modular, multi-file reasoning to process the data from AlbumOfTheYear.
 
