@@ -63,8 +63,8 @@ def main() -> None:
 
     artist_index = dataLoader.build_artist_index(csv_data)
 
-    target_artist = "Invent Animate"
-    target_rating = 80
+    target_artist = "Jane Remover"
+    target_rating = 90
 
     report = generate_summary_report(
         csv_data=csv_data,
